@@ -1,0 +1,17 @@
+{
+  "name": "focusynth",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite dev",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "@sveltejs/kit": "next",
+    "@sveltejs/adapter-static": "next",
+    "svelte": "^3.0.0",
+    "typescript": "^5.0.0",
+    "vite": "^4.0.0"
+  }
+}
